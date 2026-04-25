@@ -1,0 +1,33 @@
+:root {
+  --bg: #090910;
+  --surface: #101018;
+  --surface2: #18181f;
+  --surface3: #20202a;
+  --surface4: #28283a;
+
+  --accent: #1fdf64;
+  --accent-dim: #178f42;
+  --accent2: #00b4d8;
+
+  --text: #eeeef5;
+  --text-muted: #7777a0;
+  --text-faint: #44445a;
+
+  --border: #22222f;
+  --border-soft: #1a1a28;
+
+  --player-height: 90px;
+  --sidebar-width: 230px;
+  --topbar-height: 64px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 999px;
+
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --transition: 0.15s ease;
+  --transition-slow: 0.3s ease;
+}

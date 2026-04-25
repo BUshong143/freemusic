@@ -1,0 +1,127 @@
+.tracks-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.track-item {
+  display: grid;
+  grid-template-columns: 36px 52px 1fr auto 36px;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background var(--transition);
+  user-select: none;
+}
+
+.track-item:hover {
+  background: var(--surface2);
+}
+
+.track-item.playing {
+  background: var(--surface3);
+}
+
+.track-num {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: center;
+  min-width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.track-item.playing .track-num {
+  color: var(--accent);
+}
+
+.track-art {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  background: var(--surface3);
+  flex-shrink: 0;
+}
+
+.track-info {
+  min-width: 0;
+}
+
+.track-name {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text);
+}
+
+.track-item.playing .track-name {
+  color: var(--accent);
+}
+
+.track-artist {
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 3px;
+}
+
+.track-duration {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.track-like-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  color: var(--text-faint);
+  transition: color var(--transition), transform var(--transition);
+}
+
+.track-like-btn:hover {
+  color: var(--accent);
+  transform: scale(1.15);
+}
+
+.track-like-btn.liked {
+  color: var(--accent);
+}
+
+.track-like-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.playing-bars {
+  display: flex;
+  gap: 2px;
+  align-items: flex-end;
+  height: 14px;
+}
+
+.playing-bar {
+  width: 3px;
+  background: var(--accent);
+  border-radius: 2px;
+  animation: bar-bounce 0.65s ease-in-out infinite;
+}
+
+.playing-bar:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.playing-bar:nth-child(3) {
+  animation-delay: 0.25s;
+}
